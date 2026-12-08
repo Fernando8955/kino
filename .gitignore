@@ -1,0 +1,27 @@
+# ---------------------------------------------------------------
+# Este repositorio es PUBLICO (github.com/Fernando8955/kino) y se
+# publica solo en kino-del-sur.pages.dev. Aqui solo entra el sitio:
+#   index.html  resultados.json  kino-polla.json  loto-china.json
+#   actualizar_polla.py  PASSO-A-PASSO.md
+# Todo lo demas que caiga en esta carpeta queda fuera.
+# ---------------------------------------------------------------
+
+# wrangler
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+wrangler.jsonc
+
+# herramientas locales (claves, permisos, copias de trabajo)
+.claude/
+supabase/.temp/
+
+# material de otros proyectos guardado aqui por accidente
+apresentacoes/
+
+# basura del sistema
+.DS_Store
+._*
+node_modules/
